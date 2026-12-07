@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Central de Estudos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Container simulando a tela de um celular -->
+    <div class="mobile-frame">
+        
+        <!-- Cabeçalho de Navegação -->
+        <header class="app-header">
+            <button class="btn-back">&larr; Voltar</button>
+            <span class="breadcrumb">Biologia / Frente A</span>
+            <button class="btn-menu">•••</button>
+        </header>
+
+        <!-- Título do Tema / Pasta -->
+        <section class="topic-header">
+            <h1>Aula de Genética</h1>
+            <p class="topic-meta">1ª Lei de Mendel • 5 materiais salvos</p>
+        </section>
+
+        <!-- Barra de Busca e Filtro Rápido -->
+        <section class="controls">
+            <input type="text" class="search-bar" placeholder="[Buscar neste tema...]">
+            <div class="filter-tabs">
+                <span class="tab active">Todos</span>
+                <span class="tab">PDFs</span>
+                <span class="tab">Vídeos</span>
+                <span class="tab">Fotos</span>
+                <span class="tab">Notas</span>
+            </div>
+        </section>
+
+        <!-- Lista de Materiais Agrupados -->
+        <main class="materials-list">
+
+            <!-- Cartão 1: PDF -->
+            <article class="material-card">
+                <div class="icon-box">[PDF]</div>
+                <div class="card-info">
+                    <span class="tag">Apostila / Slide</span>
+                    <h2>Resumo_Genetica_Mendel.pdf</h2>
+                    <p class="meta">12 páginas • Adicionado ontem</p>
+                </div>
+                <div class="action-icon">&rsaquo;</div>
+            </article>
+
+            <!-- Cartão 2: Vídeo do YouTube -->
+            <article class="material-card">
+                <div class="icon-box">[▶ YT]</div>
+                <div class="card-info">
+                    <span class="tag">Vídeo Aula</span>
+                    <h2>Exercícios Resolvidos: Cruzamentos</h2>
+                    <p class="meta">YouTube • 18:45 min</p>
+                </div>
+                <div class="action-icon">&rsaquo;</div>
+            </article>
+
+            <!-- Cartão 3: Foto da Lousa -->
+            <article class="material-card">
+                <div class="icon-box">[IMG]</div>
+                <div class="card-info">
+                    <span class="tag">Foto da Lousa</span>
+                    <h2>Quadro de Punnett - Aula 04</h2>
+                    <p class="meta">Imagem JPG • 14/10</p>
+                </div>
+                <div class="action-icon">&rsaquo;</div>
+            </article>
+
+            <!-- Cartão 4: Anotação Pessoal -->
+            <article class="material-card">
+                <div class="icon-box">[TXT]</div>
+                <div class="card-info">
+                    <span class="tag">Anotação Pessoal</span>
+                    <h2>Dicas para não confundir alelos</h2>
+                    <p class="meta">Editado há 2 horas</p>
+                </div>
+                <div class="action-icon">&rsaquo;</div>
+            </article>
+
+            <!-- Cartão 5: Segundo PDF -->
+            <article class="material-card">
+                <div class="icon-box">[PDF]</div>
+                <div class="card-info">
+                    <span class="tag">Lista de Exercícios</span>
+                    <h2>Questoes_ENEM_Genetica.pdf</h2>
+                    <p class="meta">20 questões • Não iniciado</p>
+                </div>
+                <div class="action-icon">&rsaquo;</div>
+            </article>
+
+        </main>
+
+        <!-- Botão Flutuante para Adicionar Novo Material -->
+        <footer class="bottom-bar">
+            <button class="btn-add">+ Adicionar Material ao Tema</button>
+        </footer>
+
+    </div>
+
+</body>
+</html>
